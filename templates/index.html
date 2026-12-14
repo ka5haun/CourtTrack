@@ -16,6 +16,29 @@
     <main>
         <h2>Welcome to CourtTrack</h2>
         <p>Manage players, record game statistics, and track performance.</p>
+
+        <section aria-labelledby="add-player-heading">
+            <h2 id="add-player-heading">Add a player</h2>
+            {% if error %}
+                <p role="alert">{{ error }}</p>
+            {% endif %}
+            <form action="{{ url_for('add_player') }}" method="post">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" required
+                       value="{{ form_data.get('name', '') }}">
+
+                <label for="jersey_number">Jersey number</label>
+                <input id="jersey_number" name="jersey_number" type="number"
+                       min="0" step="1" required
+                       value="{{ form_data.get('jersey_number', '') }}">
+
+                <label for="position">Position</label>
+                <input id="position" name="position" type="text" required
+                       value="{{ form_data.get('position', '') }}">
+
+                <button type="submit">Add player</button>
+            </form>
+        </section>
     </main>
 
     <script src="{{ url_for('static', filename='script.js') }}"></script>
