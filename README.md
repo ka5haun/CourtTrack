@@ -49,4 +49,4 @@ Currently in the planning phase. Implementation will begin in Unit 12.
 ## Project Resources
 
 - [Jira Project Board](https://kashaun.atlassian.net/jira/software/projects/CT/boards/3/backlog)
-- [Confluence Documentation](https://kashaun.atlassian.net/wiki/spaces/CourtTrack/overview?homepageId=229573)
+- [Confluence Documentation](https://kashaun.atlassian.net/wiki/x/xYAD)
